@@ -1,0 +1,19 @@
+{
+  "id": "41121ab9-7665-4707-ae91-d5e06492cd88",
+  "title": "Cinemax TV App",
+  "slug": "cinemax-tv-app",
+  "thumbnail_url": "https://ctgmovies.com/cinemax-tv/poster.jpg",
+  "is_premium": false,
+  "country": "Hollywood",
+  "language": null,
+  "release_year": 2026,
+  "duration": null,
+  "rating": 7,
+  "description": "মুভি আর ওয়েব সিরিজের পুরো সংগ্রহ, বাংলা সাবটাইটেল আর রিমোট দিয়ে সহজ চলাচল — Android TV ও Google TV-র জন্য আলাদা করে বানানো অ্যাপ।",
+  "created_at": "2026-12-05T17:18:33.357Z",
+  "genres": [],
+  "_index": 419,
+  "stream_url_1080p": "\\",
+  "stream_url_720p": null,
+  "stream_url_480p": null
+}
